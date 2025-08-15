@@ -1,0 +1,6 @@
+components/ui/*
+hooks/use-toast.ts
+test/*
+docs/*
+*.log
+node_modules/*
